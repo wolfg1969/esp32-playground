@@ -27,6 +27,11 @@
 - **框架**：PlatformIO + Arduino 框架
 - **芯片**：ESP32
 
+## 开发板约定
+
+- **状态灯**：GPIO18，**低电平点亮**（LED 阳极接 VCC、阴极经限流电阻接 GPIO18）。
+  所有子项目如需使用状态指示灯，一律使用 GPIO18 且遵循低电平点亮的约定。
+
 ## 目录布局约定
 
 - 每个子项目包含 `platformio.ini`（PlatformIO 配置）和 `src/main.cpp`（主程序）。
