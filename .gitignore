@@ -1,0 +1,22 @@
+# PlatformIO / Arduino 构建产物
+.pio/
+.pio_core/
+.pio_packages.lock
+
+# 编译产物
+*.bin
+*.elf
+*.map
+*.o
+
+# 操作系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# 日志
+*.log
