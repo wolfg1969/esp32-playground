@@ -5,9 +5,9 @@
 ## 项目概述
 
 这是一个**学习 ESP32 的项目仓库**（ESP32 playground）。开发板是**自制的 ESP32 开发板**，
-所有固件程序均为 **AI 编写**。学习内容来源于视频教程：
+所有固件程序均为 **AI 编写**。自制开发板是从 0 开始制作，制作方法来源于视频教程：
 
-- [ESP32 学习教程](https://www.youtube.com/watch?v=S_p0YV-JlfU)
+- [ESP32 开发板制作教程](https://www.youtube.com/watch?v=S_p0YV-JlfU)
 
 ## 目录结构
 

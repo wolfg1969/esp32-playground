@@ -2,9 +2,9 @@
 
 这是一个用来**学习 ESP32** 的项目仓库。开发板是**自制的 ESP32 开发板**，所有实验/练习成果都放在这里。
 
-本项目的学习内容来源于以下视频教程：
+自制开发板是从 0 开始制作，制作方法来源于以下视频教程：
 
-- [ESP32 学习教程](https://www.youtube.com/watch?v=S_p0YV-JlfU)
+- [ESP32 开发板制作教程](https://www.youtube.com/watch?v=S_p0YV-JlfU)
 
 > **固件程序均为 AI 编写。**
 
