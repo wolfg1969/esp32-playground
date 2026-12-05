@@ -17,6 +17,7 @@
 |------|------|
 | `esp32_blink/` | LED 闪烁入门实验 |
 | `esp32_eeprom_backup/` | 24C02 EEPROM 备份程序 |
+| `esp32_max98357/` | 自制 MAX98357A 立体声模块测试（I2S 双喇叭） |
 | `esp32_oled096/` | 0.96 英寸 OLED 显示屏实验 |
 | `esp32_pms5003/` | PMS5003 激光粉尘传感器测试 |
 | `esp32_reed_switch/` | 干簧管（磁控开关）实验 |
